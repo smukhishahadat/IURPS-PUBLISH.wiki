@@ -12,10 +12,10 @@ Paltan Tower (5th Floor)
 <br> North Badda
 
 ## Knock us
-**Cell: ** 01829616787,01877724434,01877724433,01841499511
+**Cell:** 01829616787,01877724434,01877724433,01841499511
 <br>
-**e-mail: ** info@ebssbd.com
+**e-mail:** info@ebssbd.com
 <br>
-**Web Address: ** https://ebssbd.com
+**Web Address:** https://ebssbd.com
 <br>
-**Fb: ** https://facebook.com/ebssbd
+**Fb:** https://facebook.com/ebssbd
