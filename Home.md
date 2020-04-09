@@ -13,4 +13,13 @@ This is Fully University Management System
   * Jquery
   * Javascript
   * Ajax
+  * Razor View (.cshtml)
+  * Data Grid
+* Third Part Technoloty
+  * Bacode
+  * QR Code
+  * Rotativa
+  * Padger-mvc
+  * PDF
+  * Excel
 
