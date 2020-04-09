@@ -1,1 +1,1 @@
-Developed By e-Business Soft Solution Contact: info@ebssbd.com Cell: 01829616787 Web: https://ebssbd.com fb: facebook.com/ebssbd
+Developed By e-Business Soft Solution | e-mail: info@ebssbd.com | Cell: 01829616787 | Web: https://ebssbd.com | fb: https://facebook.com/ebssbd | Twitter: https://twitter.com/ebssbd
