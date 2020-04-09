@@ -1,6 +1,16 @@
-Welcome to the IURPS-PUBLISH wiki!
-Developed By e-Business Soft Solution
-Contact: info@ebssbd.com
-Cell: 01829616787
-Web: https://ebssbd.com
-fb: facebook.com/ebssbd
+Welcome to the IU Result Processing Software
+<br>
+This is Fully University Management System
+<br>
+## Environment Details
+* Programming Language: C# MVC-5
+* Framework: .Net Framework 4.5
+* Entity: EF 6.0
+* Database: Oracle 11g
+* Server IIS and Google Cloud
+* Fronted:
+  * Bootstrap
+  * Jquery
+  * Javascript
+  * Ajax
+
